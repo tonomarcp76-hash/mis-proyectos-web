@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toño — Soluciones Digitales</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2c5364 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .contenedor {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        header {
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .foto-perfil {
+            width: 150px;
+            height: 150px;
+            background: #ddd;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            border: 4px solid #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitulo {
+            font-size: 1.2rem;
+            color: #a8d8ea;
+            margin-bottom: 1rem;
+        }
+
+        .descripcion {
+            font-size: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: #e0e0e0;
+        }
+
+        section {
+            margin: 3rem 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            color: #a8d8ea;
+        }
+
+        .proyectos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tarjeta {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1.5rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+        }
+
+        .tarjeta h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #ffd700;
+        }
+
+        .tarjeta p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+
+        .habilidades {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .etiqueta {
+            background: rgba(168, 216, 234, 0.2);
+            padding: 0.6rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+
+        .contacto {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 2rem;
+            border-radius: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffd700;
+            color: #1e3a5f;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #ffed4a;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 1rem;
+            font-size: 0.9rem;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <div class="foto-perfil">👨‍💻</div>
+            <h1>Hola, soy Toño</h1>
+            <p class="subtitulo">Desarrollador de Soluciones Digitales</p>
+            <p class="descripcion">
+                Creo páginas web y plataformas digitales pensadas para negocios locales. 
+                Especializado en llevar tu idea a internet con herramientas prácticas, 
+                sencillas y efectivas. Desde tiendas en línea hasta plataformas personalizadas, 
+                construyo lo que necesitas para crecer en el mundo digital.
+            </p>
+        </header>
+
+        <section>
+            <h2>🚀 Mis Proyectos</h2>
+            <div class="proyectos">
+                <div class="tarjeta">
+                    <h3>Mercado Texcoco</h3>
+                    <p>Plataforma de compra y venta local con catálogo, carrito de compras, sistema de pagos y panel de administración.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Tiendas en Línea</h3>
+                    <p>Desarrollo de tiendas con catálogo, gestión de inventario y métodos de pago integrados.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Páginas Web</h3>
+                    <p>Sitios profesionales adaptados a dispositivos móviles, rápidos y fáciles de navegar.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>Integración de Pagos</h3>
+                    <p>Implementación de Mercado Pago, WhatsApp y formularios de confirmación de pedidos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>🛠️ Herramientas y Tecnologías</h2>
+            <div class="habilidades">
+                <span class="etiqueta">HTML5</span>
+                <span class="etiqueta">CSS3</span>
+                <span class="etiqueta">JavaScript</span>
+                <span class="etiqueta">Firebase</span>
+                <span class="etiqueta">GitHub</span>
+                <span class="etiqueta">Mercado Pago</span>
+                <span class="etiqueta">EmailJS</span>
+                <span class="etiqueta">Responsive Design</span>
+            </div>
+        </section>
+
+        <section class="contacto">
+            <h2>📬 ¿Tienes una idea?</h2>
+            <p style="max-width: 500px; margin: 0 auto; line-height: 1.7;">
+                Si necesitas una página web, una tienda en línea o una plataforma digital para tu negocio, 
+                hablemos. Construimos tu proyecto paso a paso.
+            </p>
+            <a href="https://wa.me/525577488603" target="_blank" class="btn">💬 Enviar mensaje por WhatsApp</a>
+        </section>
+
+        <footer>
+            © 2026 Toño — Soluciones Digitales | Creando plataformas que funcionan
+        </footer>
+    </div>
+</body>
+</html>
